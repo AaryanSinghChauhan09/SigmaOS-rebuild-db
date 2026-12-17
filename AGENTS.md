@@ -46,3 +46,7 @@ Architecture inspired by:
 - SigmaOS rebuild database (dependency tracking)
 - Debian BTS (Binary Transparency System)
 - Nix dependency resolution (DAG-based rebuilding)
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-rebuild-db-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
