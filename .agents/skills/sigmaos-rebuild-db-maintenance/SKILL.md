@@ -1,6 +1,6 @@
 ---
 name: sigmaos-rebuild-db-maintenance
-description: Maintain SigmaOS-rebuild-db (system): SigmaOS rebuild-db component - SigmaOS rebuild database tool for dependency tracking
+description: "Maintain SigmaOS-rebuild-db (system): SigmaOS rebuild-db component - SigmaOS rebuild database tool for dependency tracking"
 ---
 
 # SigmaOS-rebuild-db Maintenance & Parity Skill
