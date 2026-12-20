@@ -1,6 +1,6 @@
 # SigmaOS-rebuild-db
 
-SigmaOS rebuild-db component - SigmaOS rebuild database tool for dependency tracking
+SigmaOS rebuild-db - SigmaOS rebuild database tool for dependency tracking.
 
 ## Overview
 
