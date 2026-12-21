@@ -7,3 +7,6 @@ category = "Packaging"
 keywords = ["sigmaos", "rebuild", "dependency", "graph", "tracking"]
 homepage = "https://github.com/AaryanSinghChauhan09/SigmaOS-rebuild-db"
 repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-rebuild-db.git"
+
+[maturity]
+status = "implemented"
