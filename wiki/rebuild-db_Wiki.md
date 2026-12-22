@@ -6,7 +6,7 @@ SigmaOS rebuild-db component - SigmaOS rebuild database tool for dependency trac
 
 SigmaOS-rebuild-db is a SigmaOS component. **Category:** Packaging
 
-**Provides:** (none declared)
+**Provides:** `sigmaos-rebuild-db`
 
 **Depends on:** (none)
 

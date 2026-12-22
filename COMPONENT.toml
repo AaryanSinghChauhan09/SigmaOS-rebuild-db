@@ -8,5 +8,9 @@ keywords = ["sigmaos", "rebuild", "dependency", "graph", "tracking"]
 homepage = "https://github.com/AaryanSinghChauhan09/SigmaOS-rebuild-db"
 repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-rebuild-db.git"
 
+[contract]
+provides = ["sigmaos-rebuild-db"]
+depends_on = []
+
 [maturity]
 status = "implemented"
