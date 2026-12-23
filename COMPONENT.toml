@@ -1,5 +1,5 @@
 [component]
-name = "rebuild-db"
+name = "SigmaOS-rebuild-db"
 version = "0.1.0"
 description = "SigmaOS rebuild-db - SigmaOS rebuild database tool for dependency tracking"
 license = "GPL-3.0-or-later"
