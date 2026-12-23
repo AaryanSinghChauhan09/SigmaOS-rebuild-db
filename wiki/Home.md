@@ -1,10 +1,10 @@
 # SigmaOS-rebuild-db
 
-SigmaOS rebuild-db - SigmaOS rebuild database tool for dependency tracking.
+Rebuild-db - SigmaOS rebuild database tool for dependency tracking.
 
 ## Overview
 
-`SigmaOS-rebuild-db` — SigmaOS rebuild-db - SigmaOS rebuild database tool for dependency tracking. It follows the fleet-wide
+`SigmaOS-rebuild-db` — Rebuild-db - SigmaOS rebuild database tool for dependency tracking. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 

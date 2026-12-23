@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS rebuild-db - SigmaOS rebuild database tool for dependency tracking
+- **Description:** Rebuild-db - SigmaOS rebuild database tool for dependency tracking
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `rebuild-db` · Version `0.1.0` · Kind `-rebuild-db` · Category `Packaging`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
